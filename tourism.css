@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+}
+
+.whole-bg {
+    background-color: black;
+    height: 100vh;
+    width: 80vw;
+}
+
+.heading {
+    color:red;
+    font-family:"Rooto";
+    font-style:italic;
+}
+
+
+.img {
+    height:150px;
+    width:150px;
+}
+.custom_button {
+    color:white;
+    font-size:24px;
+    font-family:"Roboto";
+    background-color:goldenrod;
+    border-width:0px;
+    height:50px;
+    width:150px;
+    margin-bottom:10px;
+}
+
+/* Movie Container and Poster Styles */
+.movie-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.movie-poster {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    height: 400px;
+    width: 300px;
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+}
+
+.poster-image {
+    height: 400px;
+    width: 300px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    display: block;
+}
+
+.movie-name {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    color: white;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: bold;
+    width: 300px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.poster-button {
+    color: white;
+    font-size: 18px;
+    font-family: "Roboto";
+    background-color: goldenrod;
+    border: none;
+    padding: 12px 30px;
+    margin-top: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.poster-button:hover {
+    background-color: #d4a017;
+}
+
+/* Search Bar Styles */
+.search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.search-bar {
+    width: 300px;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid goldenrod;
+    border-radius: 5px;
+    background-color: #222;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    transition: border-color 0.3s ease;
+}
+
+.search-bar::placeholder {
+    color: #999;
+}
+
+.search-bar:focus {
+    outline: none;
+    border-color: #d4a017;
+    box-shadow: 0 0 5px rgba(218, 165, 32, 0.5);
+}
+
+.search-button {
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: goldenrod;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+    background-color: #d4a017;
+}
+
+/* Movies Grid Container */
+.movies-grid-container {
+    margin-top: 50px;
+    padding: 20px;
+    width: 100%;
+}
+
+.movies-title {
+    color: white;
+    text-align: center;
+    font-size: 36px;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Responsive Grid Layout */
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    padding: 20px;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* Movie Card Styles */
+.movie-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.movie-poster-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    height: 300px;
+    width: 225px;
+    background-color: transparent;
+}
+
+.poster-image-grid {
+    height: 300px;
+    width: 225px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.poster-image-grid:hover {
+    transform: scale(1.05);
+}
+
+.movie-name-grid {
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    color: white;
+    text-align: center;
+    margin: 0;
+    margin-bottom: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.poster-button-grid {
+    color: white;
+    font-size: 14px;
+    font-family: "Roboto";
+    background-color: goldenrod;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 120px;
+}
+
+.poster-button-grid:hover {
+    background-color: #d4a017;
+}
+
+/* Responsive Design */
+/* Tablets and smaller desktops (2 columns) */
+@media (max-width: 1024px) {
+    .movies-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+
+/* Tablets (2 columns) */
+@media (max-width: 900px) {
+    .movies-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* Small devices (1 column) */
+@media (max-width: 600px) {
+    .movies-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px;
+    }
+    
+    .movies-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+    
+    .movie-poster-grid {
+        height: 280px;
+        width: 210px;
+    }
+    
+    .poster-image-grid {
+        height: 280px;
+        width: 210px;
+    }
+    
+    .movie-name-grid {
+        font-size: 16px;
+    }
+    
+    .search-bar {
+        width: 200px;
+        font-size: 14px;
+    }
+    
+    .search-button {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
